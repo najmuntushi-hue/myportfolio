@@ -1,3 +1,4 @@
+ 
 {
   "name": "my-portfolio",
   "version": "0.1.0",
@@ -9,11 +10,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-<<<<<<< HEAD
-    "next": "^16.4.6",
-=======
     "next": "16.4.3",
->>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
