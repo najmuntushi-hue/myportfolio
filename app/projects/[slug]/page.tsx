@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
 export const instant = false;
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -6,12 +9,21 @@ import { notFound } from "next/navigation";
 const projects = {
   "bazar-dor": {
     name: "Bazar Dor",
+<<<<<<< HEAD
     category: "E-commerce Web Application",
     stack: ["Next.js", "React", "Tailwind CSS", "Better Auth", "MongoDB"],
     description:
       "Bazar Dor is a product browsing platform designed to help users explore products and product information through a modern and responsive interface.",
     live: "https://bazar-dor-liart.vercel.app/",
     github: "https://github.com/najmuntushi-hue/bazardor",
+=======
+    category: "Web Application",
+    stack: ["Next.js", "React", "Tailwind CSS", "Better Auth"],
+    description:
+      "A product browsing application designed to display product information through a modern and responsive interface.",
+    live: "https://bazar-dor-liart.vercel.app/",
+    github: "https://github.com/najmuntushi-hue/bazar-dor",
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
     challenges: [
       "Creating responsive layouts for different screen sizes.",
       "Organizing product categories and application routes.",
@@ -23,13 +35,20 @@ const projects = {
       "Improve accessibility and loading performance.",
     ],
   },
+<<<<<<< HEAD
 
+=======
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
   "dev-stack": {
     name: "Dev Stack",
     category: "Technology Platform",
     stack: ["React", "JavaScript", "Tailwind CSS", "DaisyUI"],
     description:
+<<<<<<< HEAD
       "Dev Stack is a technology discovery platform for browsing developer technologies and useful development tools.",
+=======
+      "A technology discovery platform for browsing developer technologies and tools.",
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
     live: "https://jazzy-jelly-8cb5f7.netlify.app/",
     github: "https://github.com/najmuntushi-hue/dev-stack",
     challenges: [
@@ -43,13 +62,20 @@ const projects = {
       "Add additional learning resources.",
     ],
   },
+<<<<<<< HEAD
 
+=======
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
   "fit-log": {
     name: "FitLog",
     category: "Fitness Application",
     stack: ["Next.js", "React", "Tailwind CSS"],
     description:
+<<<<<<< HEAD
       "FitLog is a fitness application focused on organizing workouts and tracking fitness activities.",
+=======
+      "A fitness application project focused on organizing workouts and tracking fitness activities.",
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
     live: "https://fit-log-blond.vercel.app/",
     github: "https://github.com/najmuntushi-hue/fit-log",
     challenges: [
@@ -58,6 +84,7 @@ const projects = {
       "Managing application data.",
     ],
     improvements: [
+<<<<<<< HEAD
       "Add workout history and progress summaries.",
       "Improve the user experience.",
       "Expand workout management features.",
@@ -104,6 +131,11 @@ const projects = {
       "Add more book categories and collections.",
       "Improve book search and filtering.",
       "Enhance the borrowing history interface.",
+=======
+      "Complete and verify the live deployment.",
+      "Add workout history and progress summaries.",
+      "Improve the user experience.",
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
     ],
   },
 };
@@ -180,6 +212,7 @@ export default async function ProjectDetailsPage({
               </a>
             )}
 
+<<<<<<< HEAD
             {project.github && (
               <a
                 className="btn btn-secondary"
@@ -191,6 +224,23 @@ export default async function ProjectDetailsPage({
               </a>
             )}
           </div>
+=======
+            <a
+              className="btn btn-secondary"
+              href={project.github}
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub Repository ↗
+            </a>
+          </div>
+
+          {!project.live && (
+            <p className="small-note">
+              A verified live project URL has not been added yet.
+            </p>
+          )}
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
         </article>
       </div>
     </main>

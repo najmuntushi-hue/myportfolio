@@ -4,6 +4,7 @@
 import { useState } from "react";
 import Link from "next/link";
 
+<<<<<<< HEAD
 type Project = {
   slug: string;
   name: string;
@@ -21,12 +22,23 @@ const projects: Project[] = [
     slug: "bazar-dor",
     name: "Bazar Dor",
     category: "E-commerce Web Application",
+=======
+const projects = [
+  {
+    slug: "bazar-dor",
+    name: "Bazar Dor",
+    category: "Web Application",
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
     image: "/bazar-dor.png",
     description:
       "A product browsing platform designed to help users explore products and product information.",
     technologies: ["Next.js", "React", "Tailwind CSS", "Better Auth"],
     live: "https://bazar-dor-liart.vercel.app/",
+<<<<<<< HEAD
     github: "https://github.com/najmuntushi-hue/bazardor",
+=======
+    github: "https://github.com/najmuntushi-hue/bazar-dor",
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
   },
   {
     slug: "dev-stack",
@@ -45,11 +57,16 @@ const projects: Project[] = [
     category: "Fitness Application",
     image: "/fit-log.png",
     description:
+<<<<<<< HEAD
       "A fitness application focused on workout organization and tracking.",
+=======
+      "A fitness application project focused on workout organization and tracking.",
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
     technologies: ["Next.js", "React", "Tailwind CSS"],
     live: "https://fit-log-blond.vercel.app/",
     github: "https://github.com/najmuntushi-hue/fit-log",
   },
+<<<<<<< HEAD
   {
     slug: "wedplan",
     name: "WedPlan",
@@ -74,6 +91,8 @@ const projects: Project[] = [
     github: "https://github.com/najmuntushi-hue/booknook-client",
     serverGithub: "https://github.com/najmuntushi-hue/booknook-server",
   },
+=======
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
 ];
 
 const skillGroups = [
@@ -189,7 +208,10 @@ export default function Home() {
               ["Education", "#education"],
               ["Experience", "#experience"],
               ["Projects", "#projects"],
+<<<<<<< HEAD
               ["Certificates", "#certificates"],
+=======
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
               ["Contact", "#contact"],
             ].map(([label, href]) => (
               <Link key={href} href={href} onClick={closeMenu}>
@@ -428,6 +450,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+<<<<<<< HEAD
 
       {/* CERTIFICATES */}
       <section id="certificates" className="section section-alt">
@@ -448,6 +471,29 @@ export default function Home() {
           </div>
         </div>
       </section>
+=======
+      
+
+<section id="certificates" className="section section-alt">
+  <div className="container">
+    <div className="section-heading">
+      <p className="eyebrow">MY ACHIEVEMENT</p>
+      <h2>My Certificate</h2>
+    </div>
+    
+<div className="certificates-grid">
+  <div className="certificate-card">
+    <img
+      src="/Certificates1.jpg"
+      alt="My Certificate"
+      className="certificate-image"
+    />
+  </div>
+</div>
+  </div>
+</section>
+
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
 
       {/* PROJECTS */}
       <section className="section" id="projects">
@@ -492,6 +538,7 @@ export default function Home() {
                     </Link>
 
                     <a
+<<<<<<< HEAD
                       href={project.live}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -519,6 +566,15 @@ export default function Home() {
                         Server GitHub ↗
                       </a>
                     )}
+=======
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-link"
+                    >
+                      GitHub ↗
+                    </a>
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
                   </div>
                 </div>
               </article>
@@ -538,6 +594,7 @@ export default function Home() {
 
           <div className="contact-grid">
             <a
+<<<<<<< HEAD
               href="mailto:najmunnahartushi@gmail.com"
               className="contact-card"
             >
@@ -547,6 +604,17 @@ export default function Home() {
             </a>
 
             <a className="contact-card" href="tel:+8801351475430">
+=======
+    href="mailto:najmunnahartushi@gmail.com"
+    className="contact-card"
+
+  >
+    <span className="contact-icon">✉</span>
+    <span className="contact-label">Email</span>
+    <strong>najmunnahartushi@gmail.com</strong>
+  </a>
+            <a className="contact-card" href="tel:+8801XXXXXXXXX">
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
               <span className="contact-icon">☎</span>
               <span className="contact-label">Phone</span>
               <strong>+880 1351475430</strong>
@@ -554,7 +622,11 @@ export default function Home() {
 
             <a
               className="contact-card"
+<<<<<<< HEAD
               href="https://wa.me/8801351475430"
+=======
+              href="https://wa.me/8801XXXXXXXXX"
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
               target="_blank"
               rel="noreferrer"
             >
@@ -566,7 +638,11 @@ export default function Home() {
 
           <a
             className="btn btn-primary contact-button"
+<<<<<<< HEAD
             href="mailto:najmunnahartushi@gmail.com"
+=======
+            href="mailto:YOUR_EMAIL@example.com"
+>>>>>>> 453b1ee8fe033d7bc7ff33a78dd871d860364a84
           >
             Say Hello ↗
           </a>
