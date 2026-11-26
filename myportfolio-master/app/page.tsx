@@ -1,4 +1,5 @@
 "use client";
+"use client";
 
 import { useState } from "react";
 import Link from "next/link";
@@ -41,7 +42,7 @@ const projects = [
     slug: "wedplan",
     name: "WedPlan",
     category: "Wedding Planning Application",
-    image: "/wedplan.png",
+    image: "/web1.png",
     description:
       "A wedding planning platform designed to connect customers with vendors and help manage wedding services through role-based dashboards.",
     technologies: ["Next.js", "React", "Tailwind CSS", "Better Auth"],
@@ -52,7 +53,7 @@ const projects = [
     slug: "booknook",
     name: "BookNook",
     category: "Online Library Application",
-    image: "/booknook.png",
+    image: "/book1.png",
     description:
       "An online library application where users can explore books, borrow them for a selected period, view borrowed books, and return them.",
     technologies: ["React", "Node.js", "Express.js", "MongoDB"],
