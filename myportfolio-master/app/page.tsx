@@ -1,20 +1,32 @@
-"use client";
+
 "use client";
 
 import { useState } from "react";
 import Link from "next/link";
 
-const projects = [
+type Project = {
+  slug: string;
+  name: string;
+  category: string;
+  image: string;
+  description: string;
+  technologies: string[];
+  live: string;
+  github: string;
+  serverGithub?: string;
+};
+
+const projects: Project[] = [
   {
     slug: "bazar-dor",
     name: "Bazar Dor",
-    category: "Web Application",
+    category: "E-commerce Web Application",
     image: "/bazar-dor.png",
     description:
       "A product browsing platform designed to help users explore products and product information.",
     technologies: ["Next.js", "React", "Tailwind CSS", "Better Auth"],
     live: "https://bazar-dor-liart.vercel.app/",
-    github: "https://github.com/najmuntushi-hue/bazar-dor",
+    github: "https://github.com/najmuntushi-hue/bazardor",
   },
   {
     slug: "dev-stack",
@@ -44,10 +56,11 @@ const projects = [
     category: "Wedding Planning Application",
     image: "/web1.png",
     description:
-      "A wedding planning platform designed to connect customers with vendors and help manage wedding services through role-based dashboards.",
+      "A wedding planning platform featuring customer and vendor registration, Google login, profile management and role-based dashboards.",
     technologies: ["Next.js", "React", "Tailwind CSS", "Better Auth"],
     live: "https://wedplan-client-wine.vercel.app/",
-    github: "",
+    github: "https://github.com/najmuntushi-hue/wedplan-client",
+    serverGithub: "https://github.com/najmuntushi-hue/wedplan-server",
   },
   {
     slug: "booknook",
@@ -55,10 +68,11 @@ const projects = [
     category: "Online Library Application",
     image: "/book1.png",
     description:
-      "An online library application where users can explore books, borrow them for a selected period, view borrowed books, and return them.",
+      "An online library application where users can explore books, borrow books, manage borrowed books and return them.",
     technologies: ["React", "Node.js", "Express.js", "MongoDB"],
     live: "https://booknook-client-ten.vercel.app/",
     github: "https://github.com/najmuntushi-hue/booknook-client",
+    serverGithub: "https://github.com/najmuntushi-hue/booknook-server",
   },
 ];
 
@@ -174,6 +188,7 @@ export default function Home() {
               ["Skills", "#skills"],
               ["Education", "#education"],
               ["Experience", "#experience"],
+              ["Certificates", "#certificates"],
               ["Projects", "#projects"],
               ["Contact", "#contact"],
             ].map(([label, href]) => (
@@ -187,10 +202,7 @@ export default function Home() {
             type="button"
             className="theme-toggle"
             onClick={() => setDarkMode((current) => !current)}
-            aria-label={
-              darkMode ? "Switch to light mode" : "Switch to dark mode"
-            }
-            title={darkMode ? "Switch to light mode" : "Switch to dark mode"}
+            aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
           >
             {darkMode ? "☀️" : "🌙"}
           </button>
@@ -417,10 +429,10 @@ export default function Home() {
       {/* CERTIFICATES */}
       <section id="certificates" className="section section-alt">
         <div className="container">
-          <div className="section-heading">
-            <p className="eyebrow">MY ACHIEVEMENT</p>
-            <h2>My Certificate</h2>
-          </div>
+          <SectionHeading
+            eyebrow="MY ACHIEVEMENT"
+            title="My Certificate"
+          />
 
           <div className="certificates-grid">
             <div className="certificate-card">
@@ -476,14 +488,32 @@ export default function Home() {
                       View Details ↗
                     </Link>
 
-                    {project.github && (
+                    <a
+                      href={project.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn btn-secondary"
+                    >
+                      Live Demo ↗
+                    </a>
+
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-link"
+                    >
+                      Client GitHub ↗
+                    </a>
+
+                    {project.serverGithub && (
                       <a
-                        href={project.github}
+                        href={project.serverGithub}
                         target="_blank"
-                        rel="noreferrer"
+                        rel="noopener noreferrer"
                         className="text-link"
                       >
-                        GitHub ↗
+                        Server GitHub ↗
                       </a>
                     )}
                   </div>
@@ -510,7 +540,7 @@ export default function Home() {
               <strong>najmunnahartushi@gmail.com</strong>
             </a>
 
-            <a className="contact-card" href="tel:+8801XXXXXXXXX">
+            <a className="contact-card" href="tel:+8801351475430">
               <span className="contact-icon">☎</span>
               <span className="contact-label">Phone</span>
               <strong>+880 1351475430</strong>
@@ -518,7 +548,7 @@ export default function Home() {
 
             <a
               className="contact-card"
-              href="https://wa.me/8801XXXXXXXXX"
+              href="https://wa.me/8801351475430"
               target="_blank"
               rel="noreferrer"
             >
@@ -530,7 +560,7 @@ export default function Home() {
 
           <a
             className="btn btn-primary contact-button"
-            href="mailto:YOUR_EMAIL@example.com"
+            href="mailto:najmunnahartushi@gmail.com"
           >
             Say Hello ↗
           </a>
