@@ -54,7 +54,7 @@ const projects: Project[] = [
     slug: "wedplan",
     name: "WedPlan",
     category: "Wedding Planning Application",
-    image: "/web1.PNG",
+    image: "/web1.png",
     description:
       "A wedding planning platform featuring customer and vendor registration, Google login, profile management and role-based dashboards.",
     technologies: ["Next.js", "React", "Tailwind CSS", "Better Auth"],
@@ -66,7 +66,7 @@ const projects: Project[] = [
     slug: "booknook",
     name: "BookNook",
     category: "Online Library Application",
-    image: "/book1.PNG",
+    image: "/book1.png",
     description:
       "An online library application where users can explore books, borrow books, manage borrowed books and return them.",
     technologies: ["React", "JavaScript", "Library Management"],
@@ -610,3 +610,4 @@ function SectionHeading({
     </div>
   );
 }
+
