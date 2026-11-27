@@ -45,7 +45,7 @@ const projects: Project[] = [
     category: "Fitness Application",
     image: "/fit-log.png",
     description:
-      "A fitness application project focused on workout organization and tracking.",
+      "A fitness application focused on workout organization and tracking.",
     technologies: ["Next.js", "React", "Tailwind CSS"],
     live: "https://fit-log-blond.vercel.app/",
     github: "https://github.com/najmuntushi-hue/fit-log",
@@ -54,7 +54,7 @@ const projects: Project[] = [
     slug: "wedplan",
     name: "WedPlan",
     category: "Wedding Planning Application",
-    image: "/web1.png",
+    image: "/web1.PNG",
     description:
       "A wedding planning platform featuring customer and vendor registration, Google login, profile management and role-based dashboards.",
     technologies: ["Next.js", "React", "Tailwind CSS", "Better Auth"],
@@ -66,10 +66,10 @@ const projects: Project[] = [
     slug: "booknook",
     name: "BookNook",
     category: "Online Library Application",
-    image: "/book1.png",
+    image: "/book1.PNG",
     description:
       "An online library application where users can explore books, borrow books, manage borrowed books and return them.",
-    technologies: ["React", "Node.js", "Express.js", "MongoDB"],
+    technologies: ["React", "JavaScript", "Library Management"],
     live: "https://booknook-client-ten.vercel.app/",
     github: "https://github.com/najmuntushi-hue/booknook-client",
     serverGithub: "https://github.com/najmuntushi-hue/booknook-server",
@@ -188,8 +188,8 @@ export default function Home() {
               ["Skills", "#skills"],
               ["Education", "#education"],
               ["Experience", "#experience"],
-              ["Certificates", "#certificates"],
               ["Projects", "#projects"],
+              ["Certificates", "#certificates"],
               ["Contact", "#contact"],
             ].map(([label, href]) => (
               <Link key={href} href={href} onClick={closeMenu}>
@@ -202,7 +202,10 @@ export default function Home() {
             type="button"
             className="theme-toggle"
             onClick={() => setDarkMode((current) => !current)}
-            aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
+            aria-label={
+              darkMode ? "Switch to light mode" : "Switch to dark mode"
+            }
+            title={darkMode ? "Switch to light mode" : "Switch to dark mode"}
           >
             {darkMode ? "☀️" : "🌙"}
           </button>
@@ -429,10 +432,10 @@ export default function Home() {
       {/* CERTIFICATES */}
       <section id="certificates" className="section section-alt">
         <div className="container">
-          <SectionHeading
-            eyebrow="MY ACHIEVEMENT"
-            title="My Certificate"
-          />
+          <div className="section-heading">
+            <p className="eyebrow">MY ACHIEVEMENT</p>
+            <h2>My Certificate</h2>
+          </div>
 
           <div className="certificates-grid">
             <div className="certificate-card">
@@ -492,7 +495,7 @@ export default function Home() {
                       href={project.live}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="btn btn-secondary"
+                      className="text-link"
                     >
                       Live Demo ↗
                     </a>
@@ -503,7 +506,7 @@ export default function Home() {
                       rel="noopener noreferrer"
                       className="text-link"
                     >
-                      Client GitHub ↗
+                      {project.serverGithub ? "Client GitHub ↗" : "GitHub ↗"}
                     </a>
 
                     {project.serverGithub && (
@@ -534,7 +537,10 @@ export default function Home() {
           />
 
           <div className="contact-grid">
-            <a href="mailto:najmunnahartushi@gmail.com" className="contact-card">
+            <a
+              href="mailto:najmunnahartushi@gmail.com"
+              className="contact-card"
+            >
               <span className="contact-icon">✉</span>
               <span className="contact-label">Email</span>
               <strong>najmunnahartushi@gmail.com</strong>
